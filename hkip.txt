@@ -1,50 +1,50 @@
-43.161.228.229#HK香港优选1
-8.212.13.94#HK香港优选2
+8.212.13.94#HK香港优选1
+125.31.3.135#HK香港优选2
 60.246.112.111#HK香港优选3
 60.246.11.122#HK香港优选4
-125.31.3.135#HK香港优选5
-43.161.253.90#HK香港优选6
-104.18.35.160#HK香港优选7
-104.18.44.89#HK香港优选8
-104.18.32.56#HK香港优选9
-216.236.51.188:1891#HK香港优选10
-38.175.195.234:8443#HK香港优选11
-156.238.232.28#HK香港优选12
-122.10.119.252#HK香港优选13
+43.161.228.229#HK香港优选5
+202.148.220.163#HK香港优选6
+38.175.195.234:8443#HK香港优选7
+38.207.177.204#HK香港优选8
+38.55.198.28:8443#HK香港优选9
 cf.3666888.xyz#HK 香港域名1
-store.ubi.com#HK 香港域名2
-cucc.cloudflare.seeck.cn#HK 香港域名3
-nrtcfdns.zone.id#HK 香港域名4
-saas.sin.fan:2096#HK 香港域名5
-crocs.com.vn#HK 香港域名6
-www.mlb-korea.com#HK 香港域名7
-advantech.com#HK 香港域名8
-saas.sin.fan#HK 香港域名9
-www.bitkub.com#HK 香港域名10
-www.dbs.com#HK 香港域名11
-www.mc.js.cool#HK 香港域名12
-www.vexere.com#HK 香港域名13
-qms.mmhh.eu.cc#HK 香港域名14
-www.jimdo.com#HK 香港域名15
+cucc.cloudflare.seeck.cn#HK 香港域名2
+store.ubi.com#HK 香港域名3
+cloudflare.seeck.cn#HK 香港域名4
+nrtcfdns.zone.id#HK 香港域名5
+www.dbs.com#HK 香港域名6
+vinhomes.vn#HK 香港域名7
+www.kingpower.com#HK 香港域名8
+www.vexere.com#HK 香港域名9
+decathlon.qa#HK 香港域名10
+mfa.gov.ua#HK 香港域名11
+saas.sin.fan:2096#HK 香港域名12
+ryn.ircf.space#HK 香港域名13
+bestcf.030101.xyz#HK 香港域名14
+hongkongairport.com#HK 香港域名15
 batdongsan.com.vn#HK 香港域名16
-bestcf.030101.xyz#HK 香港域名17
-starbucks.qa#HK 香港域名18
-psm.ircf.space#HK 香港域名19
-sy.hhhhh.eu.org#HK 香港域名20
-decathlon.qa#HK 香港域名21
-vinhomes.vn#HK 香港域名22
-guardian.com.vn#HK 香港域名23
-hongkongairport.com#HK 香港域名24
-ryn.ircf.space#HK 香港域名25
-yg6.ygkkk.dpdns.org#HK 香港域名26
-cm.mmhh.eu.cc#HK 香港域名27
-test.509666.xyz#HK 香港域名28
-mfa.gov.ua#HK 香港域名29
-leyun.cloud#HK 香港域名30
-yesstyle.com#HK 香港域名31
-smt.ircf.space#HK 香港域名32
-stonexbullion.com#HK 香港域名33
-shop.glico.com#HK 香港域名34
-www.airasia.com#HK 香港域名35
-www.kingpower.com#HK 香港域名36
-cloudflare.seeck.cn#HK 香港域名37
+saas.sin.fan#HK 香港域名17
+sy.hhhhh.eu.org#HK 香港域名18
+advantech.com#HK 香港域名19
+psm.ircf.space#HK 香港域名20
+www.jimdo.com#HK 香港域名21
+yg6.ygkkk.dpdns.org#HK 香港域名22
+www.airasia.com#HK 香港域名23
+qms.mmhh.eu.cc#HK 香港域名24
+www.mc.js.cool#HK 香港域名25
+cm.mmhh.eu.cc#HK 香港域名26
+crocs.com.vn#HK 香港域名27
+stonexbullion.com#HK 香港域名28
+yesstyle.com#HK 香港域名29
+guardian.com.vn#HK 香港域名30
+test.509666.xyz#HK 香港域名31
+www.bitkub.com#HK 香港域名32
+www.mlb-korea.com#HK 香港域名33
+starbucks.qa#HK 香港域名34
+smt.ircf.space#HK 香港域名35
+leyun.cloud#HK 香港域名36
+ctcc.cloudflare.seeck.cn#HK 香港域名37
+cloudflare-ip.mofashi.ltd#HK 香港域名38
+deepin.org#HK 香港域名39
+www.5h.com#HK 香港域名40
+cloudflare.182682.xyz#HK 香港域名41
