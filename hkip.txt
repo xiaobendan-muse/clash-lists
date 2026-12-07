@@ -1,50 +1,50 @@
 125.31.3.135#HK香港优选1
-60.246.112.111#HK香港优选2
-60.246.11.122#HK香港优选3
-154.36.146.33#HK香港优选4
-38.175.195.234:8443#HK香港优选5
-68.64.178.42#HK香港优选6
+60.246.11.122#HK香港优选2
+60.246.112.111#HK香港优选3
+38.175.195.234:8443#HK香港优选4
 cf.3666888.xyz#HK 香港域名1
-starbucks.qa#HK 香港域名2
-www.bitkub.com#HK 香港域名3
-advantech.com#HK 香港域名4
-test.509666.xyz#HK 香港域名5
-saas.sin.fan:2096#HK 香港域名6
-www.airasia.com#HK 香港域名7
-vinhomes.vn#HK 香港域名8
-www.mc.js.cool#HK 香港域名9
-www.affirm.com#HK 香港域名10
-cfyx.dnspod.20237737.xyz#HK 香港域名11
-cloudflare-eth.com#HK 香港域名12
-www.vexere.com#HK 香港域名13
-www.kingpower.com#HK 香港域名14
-www.dbs.com#HK 香港域名15
-saas.sin.fan#HK 香港域名16
-jebsen.com#HK 香港域名17
-mfa.gov.ua#HK 香港域名18
-stonexbullion.com#HK 香港域名19
-www.kia.com#HK 香港域名20
-www.mlb-korea.com#HK 香港域名21
-cloudflare-ip.mofashi.ltd#HK 香港域名22
-store.ubi.com#HK 香港域名23
-ctcc.cloudflare.seeck.cn#HK 香港域名24
-deepin.org#HK 香港域名25
-www.5h.com#HK 香港域名26
-cloudflare.182682.xyz#HK 香港域名27
-nrtcfdns.zone.id#HK 香港域名28
-cloudflare.seeck.cn#HK 香港域名29
-guardian.com.vn#HK 香港域名30
-yg6.ygkkk.dpdns.org#HK 香港域名31
-leyun.cloud#HK 香港域名32
-psm.ircf.space#HK 香港域名33
-hongkongairport.com#HK 香港域名34
-www.jimdo.com#HK 香港域名35
-ryn.ircf.space#HK 香港域名36
-batdongsan.com.vn#HK 香港域名37
-decathlon.qa#HK 香港域名38
-yg7.ygkkk.dpdns.org#HK 香港域名39
-smt.ircf.space#HK 香港域名40
-yg12.ygkkk.dpdns.org#HK 香港域名41
-linear.app#HK 香港域名42
-cf.92555.xyz#HK 香港域名43
-jobsdb.com#HK 香港域名44
+advantech.com#HK 香港域名2
+cloudflare-eth.com#HK 香港域名3
+leyun.cloud#HK 香港域名4
+www.kia.com#HK 香港域名5
+cfyx.dnspod.20237737.xyz#HK 香港域名6
+icook.tw:2053#HK 香港域名7
+saas.sin.fan#HK 香港域名8
+yg6.ygkkk.dpdns.org#HK 香港域名9
+hwb.ircf.space#HK 香港域名10
+www.jimdo.com#HK 香港域名11
+starbucks.qa#HK 香港域名12
+saas.sin.fan:2096#HK 香港域名13
+linear.app#HK 香港域名14
+test.509666.xyz#HK 香港域名15
+www.bitkub.com#HK 香港域名16
+www.dbs.com#HK 香港域名17
+www.vexere.com#HK 香港域名18
+www.mc.js.cool#HK 香港域名19
+decathlon.qa#HK 香港域名20
+www.airasia.com#HK 香港域名21
+jobsdb.com#HK 香港域名22
+jebsen.com#HK 香港域名23
+www.affirm.com#HK 香港域名24
+mfa.gov.ua#HK 香港域名25
+www.kingpower.com#HK 香港域名26
+hongkongairport.com#HK 香港域名27
+vinhomes.vn#HK 香港域名28
+stonexbullion.com#HK 香港域名29
+www.5h.com#HK 香港域名30
+deepin.org#HK 香港域名31
+cloudflare-ip.mofashi.ltd#HK 香港域名32
+www.mlb-korea.com#HK 香港域名33
+store.ubi.com#HK 香港域名34
+cloudflare.seeck.cn#HK 香港域名35
+nrtcfdns.zone.id#HK 香港域名36
+cloudflare.182682.xyz#HK 香港域名37
+cf.92555.xyz#HK 香港域名38
+batdongsan.com.vn#HK 香港域名39
+guardian.com.vn#HK 香港域名40
+yg7.ygkkk.dpdns.org#HK 香港域名41
+psm.ircf.space#HK 香港域名42
+smt.ircf.space#HK 香港域名43
+yg12.ygkkk.dpdns.org#HK 香港域名44
+cf.468123.xyz#HK 香港域名45
+www.emerson.com#HK 香港域名46
