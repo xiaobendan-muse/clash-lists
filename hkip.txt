@@ -1,50 +1,50 @@
-172.64.48.226#HK香港优选1
-104.18.33.105#HK香港优选2
-172.64.148.135#HK香港优选3
-43.161.228.229#HK香港优选4
+34.81.235.161#HK香港优选1
+104.18.42.243:8443#HK香港优选2
+104.18.33.105#HK香港优选3
+172.64.148.135#HK香港优选4
+172.64.48.226#HK香港优选5
+108.162.192.5#HK香港优选6
+154.9.24.17:2053#HK香港优选7
+43.161.228.229#HK香港优选8
 cf.3666888.xyz#HK 香港域名1
-yg11.ygkkk.dpdns.org#HK 香港域名2
-foodpanda.hk#HK 香港域名3
-www.shopify.com#HK 香港域名4
-funko.com#HK 香港域名5
-digitalocean.com#HK 香港域名6
-cdnjs.com#HK 香港域名7
-visa.com#HK 香港域名8
-icook.tw:2053#HK 香港域名9
-store.sony.com.sg#HK 香港域名10
-www.visa.com#HK 香港域名11
-www.5h.com#HK 香港域名12
-deepin.org#HK 香港域名13
-nrtcfdns.zone.id#HK 香港域名14
-www.emerson.com#HK 香港域名15
-smt.ircf.space#HK 香港域名16
-saas.sin.fan:2096#HK 香港域名17
-gh-proxy.com#HK 香港域名18
-psm.ircf.space#HK 香港域名19
-skk.moe#HK 香港域名20
-polestar.com#HK 香港域名21
-linear.app#HK 香港域名22
-glassdoor.com#HK 香港域名23
-test.509666.xyz#HK 香港域名24
-sy.mmhh.eu.cc#HK 香港域名25
-www.allianz.com#HK 香港域名26
-yg6.ygkkk.dpdns.org#HK 香港域名27
-time.is#HK 香港域名28
-www.sage.com#HK 香港域名29
-yd.mmhh.eu.cc#HK 香港域名30
-ztl.ircf.space#HK 香港域名31
-jobsdb.com#HK 香港域名32
-bestcf.030101.xyz#HK 香港域名33
-cmcc.877774.xyz#HK 香港域名34
-chotot.com#HK 香港域名35
-qms.mmhh.eu.cc#HK 香港域名36
-chrono24.com#HK 香港域名37
-vinhomes.vn#HK 香港域名38
-mfa.gov.ua#HK 香港域名39
-jebsen.com#HK 香港域名40
-www.mc.js.cool#HK 香港域名41
-www.jimdo.com#HK 香港域名42
-yg4.ygkkk.dpdns.org#HK 香港域名43
-www.asda.com#HK 香港域名44
-saas.sin.fan#HK 香港域名45
-www.doordash.com#HK 香港域名46
+wto.hhhhh.eu.org#HK 香港域名2
+dx.hhhhh.eu.org#HK 香港域名3
+openai.hhhhh.eu.org#HK 香港域名4
+cf.777791.xyz#HK 香港域名5
+cdn.tzpro.xyz#HK 香港域名6
+www.5h.com#HK 香港域名7
+deepin.org#HK 香港域名8
+nrtcfdns.zone.id#HK 香港域名9
+chotot.com#HK 香港域名10
+saas.sin.fan:2096#HK 香港域名11
+icook.tw:2053#HK 香港域名12
+www.emerson.com#HK 香港域名13
+funko.com#HK 香港域名14
+chrono24.com#HK 香港域名15
+www.allianz.com#HK 香港域名16
+time.is#HK 香港域名17
+www.mc.js.cool#HK 香港域名18
+gh-proxy.com#HK 香港域名19
+ztl.ircf.space#HK 香港域名20
+linear.app#HK 香港域名21
+www.visa.com#HK 香港域名22
+jebsen.com#HK 香港域名23
+store.sony.com.sg#HK 香港域名24
+psm.ircf.space#HK 香港域名25
+vinhomes.vn#HK 香港域名26
+cdnjs.com#HK 香港域名27
+visa.com#HK 香港域名28
+www.asda.com#HK 香港域名29
+smt.ircf.space#HK 香港域名30
+qms.mmhh.eu.cc#HK 香港域名31
+mfa.gov.ua#HK 香港域名32
+sy.mmhh.eu.cc#HK 香港域名33
+www.jimdo.com#HK 香港域名34
+bestcf.030101.xyz#HK 香港域名35
+foodpanda.hk#HK 香港域名36
+jobsdb.com#HK 香港域名37
+yd.mmhh.eu.cc#HK 香港域名38
+yg11.ygkkk.dpdns.org#HK 香港域名39
+polestar.com#HK 香港域名40
+www.shopify.com#HK 香港域名41
+www.sage.com#HK 香港域名42
